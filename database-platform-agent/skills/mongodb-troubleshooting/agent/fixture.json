@@ -1,0 +1,22 @@
+{
+  "target": "mongodb-demo",
+  "environment": "demo",
+  "authorized": true,
+  "request": {
+    "target": "mongodb-demo",
+    "environment": "demo",
+    "scenario": "connections",
+    "start": "2026-01-01T10:00:00Z",
+    "end": "2026-01-01T10:15:00Z"
+  },
+  "checks": {
+    "connections": {
+      "start": "2026-01-01T10:00:00Z",
+      "end": "2026-01-01T10:15:00Z",
+      "current": 92,
+      "effective_limit": 100,
+      "risk_ratio": 0.9,
+      "source": "fixture://mongodb/connections"
+    }
+  }
+}

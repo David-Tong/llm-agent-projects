@@ -1,0 +1,20 @@
+{
+  "target": "oracle-demo",
+  "environment": "demo",
+  "authorized": true,
+  "request": {
+    "target": "oracle-demo",
+    "environment": "demo",
+    "scenario": "availability",
+    "start": "2026-01-01T10:00:00Z",
+    "end": "2026-01-01T10:15:00Z"
+  },
+  "checks": {
+    "availability": {
+      "start": "2026-01-01T10:00:00Z",
+      "end": "2026-01-01T10:15:00Z",
+      "availability_state": "unavailable",
+      "source": "fixture://oracle/availability"
+    }
+  }
+}

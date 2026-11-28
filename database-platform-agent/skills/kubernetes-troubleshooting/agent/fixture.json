@@ -1,0 +1,20 @@
+{
+  "target": "kubernetes-demo",
+  "environment": "demo",
+  "authorized": true,
+  "request": {
+    "target": "kubernetes-demo",
+    "environment": "demo",
+    "scenario": "pending",
+    "start": "2026-01-01T10:00:00Z",
+    "end": "2026-01-01T10:15:00Z"
+  },
+  "checks": {
+    "scheduling": {
+      "start": "2026-01-01T10:00:00Z",
+      "end": "2026-01-01T10:15:00Z",
+      "scheduling_state": "unschedulable",
+      "source": "fixture://kubernetes/scheduling"
+    }
+  }
+}

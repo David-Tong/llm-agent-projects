@@ -1,0 +1,22 @@
+{
+  "target": "postgresql-demo",
+  "environment": "demo",
+  "authorized": true,
+  "request": {
+    "target": "postgresql-demo",
+    "environment": "demo",
+    "scenario": "connections",
+    "start": "2026-01-01T10:00:00Z",
+    "end": "2026-01-01T10:15:00Z"
+  },
+  "checks": {
+    "connection_pressure": {
+      "start": "2026-01-01T10:00:00Z",
+      "end": "2026-01-01T10:15:00Z",
+      "connections": 92,
+      "effective_limit": 100,
+      "risk_ratio": 0.9,
+      "source": "fixture://postgresql/connection_pressure"
+    }
+  }
+}

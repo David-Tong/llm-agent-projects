@@ -1,0 +1,30 @@
+{
+  "id": "kubernetes-troubleshooting",
+  "version": "1.0.0-demo",
+  "scenarios": {
+    "pending": [
+      {
+        "id": "scheduling",
+        "hypothesis": "Pod 调度或存储异常"
+      }
+    ],
+    "crashloop": [
+      {
+        "id": "container_exit",
+        "hypothesis": "容器异常退出"
+      }
+    ],
+    "readiness": [
+      {
+        "id": "readiness",
+        "hypothesis": "就绪探针异常"
+      }
+    ],
+    "service": [
+      {
+        "id": "endpoints",
+        "hypothesis": "Service 就绪端点异常"
+      }
+    ]
+  }
+}

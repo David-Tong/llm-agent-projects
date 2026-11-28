@@ -1,0 +1,10 @@
+{
+  "id": "database-connection-timeout",
+  "version": "1.0.0-demo",
+  "description": "Illustrative read-only checks; thresholds and observations are fixture data, not platform policy.",
+  "steps": [
+    {"id": "health", "version": "1", "tool": "instance_health", "hypothesis": "实例不可用", "required": true},
+    {"id": "capacity", "version": "1", "tool": "connection_capacity", "hypothesis": "连接容量达到示例风险条件", "required": true},
+    {"id": "network", "version": "1", "tool": "network_path", "hypothesis": "客户端网络路径异常", "required": true}
+  ]
+}

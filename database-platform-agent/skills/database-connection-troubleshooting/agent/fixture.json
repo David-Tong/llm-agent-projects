@@ -1,0 +1,11 @@
+{
+  "target": "orders-db",
+  "environment": "demo",
+  "authorized": true,
+  "request": {"target": "orders-db", "environment": "demo", "start": "2026-01-01T10:00:00Z", "end": "2026-01-01T10:15:00Z"},
+  "checks": {
+    "instance_health": {"start": "2026-01-01T10:00:00Z", "end": "2026-01-01T10:15:00Z", "abnormal": false, "source": "fixture://health/1"},
+    "connection_capacity": {"start": "2026-01-01T10:00:00Z", "end": "2026-01-01T10:15:00Z", "used": 92, "limit": 100, "risk_ratio": 0.9, "source": "fixture://capacity/1"},
+    "network_path": {"start": "2026-01-01T10:00:00Z", "end": "2026-01-01T10:15:00Z", "error": "timeout"}
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "oracle-troubleshooting",
+  "version": "1.0.0-demo",
+  "scenarios": {
+    "availability": [
+      {
+        "id": "availability",
+        "hypothesis": "实例或监听器异常"
+      }
+    ],
+    "resources": [
+      {
+        "id": "resource_pressure",
+        "hypothesis": "会话或进程资源存在压力"
+      }
+    ],
+    "blocking": [
+      {
+        "id": "blocking",
+        "hypothesis": "存在相关阻塞"
+      }
+    ],
+    "data_guard": [
+      {
+        "id": "data_guard",
+        "hypothesis": "Data Guard 状态异常"
+      }
+    ]
+  }
+}

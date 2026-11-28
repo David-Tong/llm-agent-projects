@@ -1,0 +1,24 @@
+{
+  "id": "mongodb-troubleshooting",
+  "version": "1.0.0-demo",
+  "scenarios": {
+    "connections": [
+      {
+        "id": "connections",
+        "hypothesis": "连接容量存在压力"
+      }
+    ],
+    "replication": [
+      {
+        "id": "replica_health",
+        "hypothesis": "副本集状态异常"
+      }
+    ],
+    "slow_operations": [
+      {
+        "id": "operation_latency",
+        "hypothesis": "操作延迟异常"
+      }
+    ]
+  }
+}
